@@ -1,0 +1,4 @@
+# Created by cloud-init v. 24.4.1-0ubuntu0~20.04.3 on Wed, 26 Nov 2025 14:13:15 +0000
+
+# User rules for janelv1
+janelv1 ALL=(ALL) NOPASSWD:ALL
